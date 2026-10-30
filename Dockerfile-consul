@@ -1,1 +1,1 @@
-FROM python:3.11-slim
+FROM mysql:8.0.39
